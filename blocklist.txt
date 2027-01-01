@@ -1,0 +1,68 @@
+! Title: Gravity
+! Description: Pi-hole (FTL v5.22+) blocklist for Finland
+!
+! Sanoman oma seuranta: Google Tag Managerin first-party-proxy (cdn./cdx.pongo.hs.fi)
+||pongo.hs.fi^
+sp.sanoma-sst.fi
+aas.snmdt.fi
+api.glimr.io
+!
+! Yleisömittaus (AudienceProject, Finnpanel)
+||userreport.com^
+||dnt-userreport.com^
+sanoma.endpoint.finnpanel.fi
+!
+! Tag managerit (lataavat mainos- ja seurantakumppanit)
+||assets.adobedtm.com^
+||www.googletagmanager.com^
+!
+! Adobe Experience Platform
+adobedc.net.ssl.sc.omtrdc.net
+edge.adobedc.net
+!
+! A/B-testaus
+||sanoma.cdn-v3.conductrics.com^
+!
+! Sovellusalustan analytiikka
+||data.richie.app^
+||app-analytics-services.com^
+!
+! Google Ad Manager
+||googleads.g.doubleclick.net^
+||pubads.g.doubleclick.net^
+||securepubads.g.doubleclick.net^
+||tpc.googlesyndication.com^
+||safeframe.googlesyndication.com^
+ad.doubleclick.net
+pagead2.googlesyndication.com
+ep2.adtrafficquality.google
+!
+! FreeWheel (videomainokset, Nelonen Media)
+||fwmrm.net^
+||fwgtm.akadns.net^
+nelonenmedia-pmd-ads-spotgate.nm-stream.nelonenmedia.fi
+nelonenmedia-pmd-ads-manual.nm-stream.nelonenmedia.fi
+!
+! Adform
+track.adform.net
+track-eu.adformnet.akadns.net
+!
+! The Trade Desk ja DoubleVerify
+de2-bid.adsrvr.org
+enduser.adsrvr.org
+tpsc-video-eu.doubleverify.com
+tpsc-ew1.doubleverify.com
+!
+! Muu analytiikka
+pagestates-tracking.crazyegg.com
+sdk.fra-02.braze.eu
+o1158394.ingest.us.sentry.io
+!
+! Ohjelmistojen telemetria
+improving.duckduckgo.com
+brave-core-ext.s3.brave.com
+mobile.events.data.microsoft.com
+onedscolprdeus09.eastus.cloudapp.azure.com
+merlot-monitoring.centrastage.net
+merlot-agent-notifications.centrastage.net
+update-merlot.centrastage.net
